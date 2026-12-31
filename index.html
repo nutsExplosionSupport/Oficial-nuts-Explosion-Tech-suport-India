@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oficial nuts Explosion Tech suport India</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: #965b53;
+      font-family: 'Courier New', Courier, monospace, sans-serif;
+      color: #ffffff;
+      text-shadow: 
+        -1px -1px 0 rgba(0, 0, 0, 0.7),  
+         1px -1px 0 rgba(0, 0, 0, 0.7),
+        -1px  1px 0 rgba(0, 0, 0, 0.7),
+         1px  1px 0 rgba(0, 0, 0, 0.7);
+      position: relative;
+      overflow-x: hidden;
+    }
+
+
+    .bg-collage {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    .bg-collage img {
+      position: absolute;
+      object-fit: cover;
+    }
+
+
+    .gif-left {
+      width: 48vw;
+      aspect-ratio: 971.42 / 947.68;
+      height: auto;
+      left: -8vw;
+      top: -8vh;
+      transform: rotate(12.97deg);
+      z-index: 1;
+    }
+
+    .gif-center {
+      width: 34vw;
+      height: 100vh;
+      left: 34vw;
+      top: 0;
+      transform: rotate(0deg);
+      z-index: 2;
+    }
+
+  
+    .gif-right {
+      width: 48vw;
+      height: 82vh;
+      left: 53vw;
+      top: 23vh;
+      transform: rotate(-10.36deg);
+      z-index: 3;
+    }
+
+    .bg-tint {
+      position: fixed;
+      inset: 0;
+      background: rgba(150, 91, 83, 0.62);
+      z-index: -1;
+      pointer-events: none;
+    }
+    .top-banner {
+      background: rgba(95, 62, 58, 0.55);
+      text-align: center;
+      padding: 12px 2vw;
+      font-size: clamp(20px, 2.3vw, 36px);
+      line-height: 1.35;
+    }
+
+
+    .subtitle {
+      text-align: center;
+      font-size: clamp(20px, 2.1vw, 32px);
+      margin: 14px 0 32px;
+    }
+
+    .main-content {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .left-col {
+      padding-left: 2.2vw;
+    }
+
+    .left-col h2 {
+      font-size: clamp(20px, 2vw, 30px);
+      font-weight: normal;
+      margin-bottom: 24px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 32px 6vw;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .card-img {
+      width: 11.5vw;
+      height: 11.5vw;
+      min-width: 145px;
+      min-height: 145px;
+      border-radius: 12px;
+      background-color: rgba(215, 198, 196, 0.85);
+      overflow: hidden;
+    }
+
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card p {
+      margin-top: 10px;
+      font-size: clamp(14px, 1.15vw, 18px);
+      white-space: nowrap;
+    }
+
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      margin-top: 115px;
+    }
+
+    .right-col h2 {
+      font-size: clamp(20px, 2.1vw, 32px);
+      font-weight: normal;
+      padding-right: 1.2vw;
+      margin-bottom: 48px;
+      white-space: nowrap;
+    }
+
+    .status-bar {
+      background: #a64646;
+      width: 28vw;
+      min-width: 280px;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: clamp(14px, 1.15vw, 18px);
+      border-radius: 10px 0 0 5px;
+    }
+
+
+    @media (max-width: 820px) {
+      .main-content {
+        flex-direction: column;
+        align-items: center;
+      }
+      .left-col {
+        padding-left: 0;
+      }
+      .right-col {
+        align-items: center;
+        margin-top: 40px;
+        width: 100%;
+      }
+      .right-col h2 {
+        padding-right: 0;
+      }
+      .status-bar {
+        width: 90%;
+        border-radius: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="bg-collage">
+    <img src="gif1.gif" class="gif-left" alt="">
+    <img src="gif2.gif" class="gif-center" alt="">
+    <img src="gif3.gif" class="gif-right" alt="">
+  </div>
+  <div class="bg-tint"></div>
+
+  <header class="top-banner">
+    Oficial nuts Explosion Tech suport India Has closed due to no<br>
+    Funding.
+  </header>
+
+  <div class="subtitle">Pammoporanga!</div>
+
+  <main class="main-content">
+    <section class="left-col">
+      <h2>नया क्या है?</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-img">
+            <img src="worker.jpg" alt="Рабочий">
+          </div>
+          <p>1 नया वर्कर जोड़ा गया!</p>
+        </div>
+
+        <div class="card">
+          <div class="card-img">
+            <img src="chess.jpg" alt="Шахматы">
+          </div>
+          <p>शतरंज के नए मोहरे जोड़े गए</p>
+        </div>
+
+        <div class="card">
+          <div class="card-img"></div>
+          <p>एक हवा जोड़ दी!</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right-col">
+      <h2>कोई समस्या है? यहाँ लिखें!</h2>
+      <div class="status-bar">Tidak berfungsi!</div>
+    </aside>
+  </main>
+
+</body>
+</html>
