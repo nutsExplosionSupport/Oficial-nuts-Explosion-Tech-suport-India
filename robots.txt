@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nutsexplosionsupport.github.io/Oficial-nuts-Explosion-Tech-suport-India/sitemap.xml
